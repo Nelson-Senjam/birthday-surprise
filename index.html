@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8fb">
+  <title>A Little Surprise for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <section class="welcome" id="welcome">
+    <div class="welcome-card">
+      <p class="eyebrow">A LITTLE SURPRISE IS WAITING</p>
+      <div class="qr-art" aria-hidden="true"><span>♥</span></div>
+      <h1>Something special<br><em>for you.</em></h1>
+      <p class="muted">A tiny corner of the internet, made with love.</p>
+      <button class="primary-btn" id="openSurprise">Open your surprise <span>↗</span></button>
+    </div>
+    <p class="tiny-note">Best viewed with the sound on, but it works silently too.</p>
+  </section>
+
+  <main id="experience" class="hidden">
+    <section class="hero">
+      <p class="eyebrow light">MADE WITH LOVE</p>
+      <p class="small-line">Today is all about you</p>
+      <h1>Happy<br>Birthday<span class="period">.</span></h1>
+      <p class="hero-name">for <span data-name>Pamii💗</span></p>
+      <button class="scroll-cue" data-scroll="#memories">SCROLL TO UNWRAP <span>↓</span></button>
+      <div class="confetti" id="confetti"></div>
+    </section>
+
+    <section class="section memories" id="memories">
+      <p class="eyebrow">CHAPTER ONE · THE LITTLE THINGS</p>
+      <h2>Moments worth<br><em>keeping.</em></h2>
+      <p class="section-intro">Some memories deserve their own little place. Add your favourite photos below.</p>
+      <div class="photo-grid">
+        <figure class="polaroid tilt-left"><img src="first.jpeg" alt="First photo"><figcaption>A moment to remember ✿</figcaption></figure>
+        <figure class="polaroid tilt-right"><img src="second.jpeg" alt="Second photo"><figcaption>One of my favourites</figcaption></figure>
+        <figure class="polaroid tilt-left"><img src="last.jpeg" alt="Third photo"><figcaption>Keep this one close</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section tree-section">
+      <p class="eyebrow">CHAPTER TWO · GROWING GOOD THINGS</p>
+      <h2>A little tree<br>of <em>love.</em></h2>
+      <p class="section-intro">May your days keep growing brighter, softer and more beautiful.</p>
+      <div class="tree-stage">
+        <svg class="heart-tree" viewBox="0 0 440 430" role="img" aria-label="A tree with pink and yellow heart-shaped leaves">
+          <path class="trunk" d="M220 390 C216 330 220 270 218 215 C215 175 185 148 145 120 M218 225 C245 180 278 150 320 117 M217 280 C185 250 150 235 112 215 M220 275 C260 245 298 225 340 207 M218 185 C210 145 208 110 205 82"/>
+          <g id="treeHearts"></g>
+        </svg>
+      </div>
+      <p class="tree-caption">Let every little wish take root.</p>
+    </section>
+
+    <section class="section loved-section">
+      <p class="eyebrow">CHAPTER THREE · A REMINDER</p>
+      <div class="balloon">♥</div>
+      <h2>You are<br><em>so loved.</em></h2>
+      <div class="love-notes">
+        <span>Your kindness makes a difference.</span>
+        <span>You make ordinary days brighter.</span>
+        <span>The world is better with you in it.</span>
+        <span>Never forget how special you are.</span>
+      </div>
+    </section>
+
+    <section class="section wish-section">
+      <p class="eyebrow">CHAPTER FOUR · MAKE A WISH</p>
+      <h2>Make a wish,<br><em><span data-name>Pamii💗</span>.</em></h2>
+      <p class="section-intro">Close your eyes for a moment and think of something wonderful.</p>
+      <div class="cake-wrap">
+        <div class="flame" id="flame"></div>
+        <div class="candle"></div>
+        <div class="cake-top"></div><div class="cake"><span></span><span></span><span></span></div>
+        <div class="plate"></div>
+      </div>
+      <button class="primary-btn" id="blowCandle">Make a wish & blow out the candle ✨</button>
+      <p class="wish-message" id="wishMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="section letter-section">
+      <p class="eyebrow">CHAPTER FIVE · ONE LAST THING</p>
+      <h2>One last thing,<br><em><span data-name>Pamii💗</span>...</em></h2>
+      <button class="envelope" id="openLetter" aria-label="Open your letter">
+        <span class="envelope-back"></span><span class="letter-paper">A note<br>for you ♡</span><span class="envelope-front"></span><span class="envelope-flap"></span>
+      </button>
+      <p class="section-intro">Tap the envelope to read your little letter.</p>
+      <article class="letter hidden" id="letter">
+        <p class="letter-dear">Dear <span data-name>Pamii💗</span>,</p>
+        <p>Another year of you being wonderfully you. Thank you for the laughter, the kindness, and all the little moments that make life brighter.</p>
+        <p>May this new chapter bring you peaceful days, exciting adventures, good people, and countless reasons to smile. Keep being your lovely self.</p>
+        <p class="signature">With lots of love,<br><span data-sender>Nelson</span> ♡</p>
+      </article>
+      <button class="text-btn" id="replay">↻ Replay from the beginning</button>
+    </section>
+    <footer>MADE JUST FOR YOU <span>♥</span></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
